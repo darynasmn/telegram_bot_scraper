@@ -202,9 +202,6 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
 
 def main() -> None:
     """Run the bot."""
-    # Create the Application and pass it your bot's token.
-    application = Application.builder().token(
-        "6940137380:AAHNiSIk_Sb5YW9T3LmrqoXLjFVpAPIkGXM").build()
 
     application.add_handler(CommandHandler("start", start))
 
